@@ -1,0 +1,1 @@
+CppLogger version 1.0 - *Developped by Florian Lopitaux*
