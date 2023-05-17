@@ -19,7 +19,7 @@ int main() {
 ```
 
 *output file content* <br/>
-![image of the output file content after the program execution]()
+![image of the output file content after the program execution](https://github.com/florianLopitaux/CppLogger/blob/release-1.x/assets/output_file_logs.jpg)
 
 ---
 ## Code explanation
