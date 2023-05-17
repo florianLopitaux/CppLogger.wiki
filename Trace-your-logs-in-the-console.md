@@ -19,7 +19,7 @@ int main() {
 ```
 
 *Program console output* <br/>
-![image of the console output of the program execution]()
+![image of the console output of the program execution](https://github.com/florianLopitaux/CppLogger/blob/release-1.x/assets/console_logs.jpg)
 
 ---
 ## Code explanation
