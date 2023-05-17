@@ -1,7 +1,8 @@
 ## Introduction
 **CppLogger** is an open-source cross-platform develoment C++ lightweight library. The purpose is to display beautiful message of logging in your console or in an output file with a debug level system to manage the display of debug traces for programs.
 
-Navigate in the sidebar on the left ➡️ to access of the wiki of the library.
+Navigate in the sidebar on the left ➡️ to access of the wiki of the library. <br/>
+Also all headers file have their code documented.
 
 ## Installing
 A release package/branch is available with a README file which explains how integrate the library in his project. <br/>
