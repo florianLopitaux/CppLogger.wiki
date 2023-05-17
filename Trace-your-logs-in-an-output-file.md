@@ -10,7 +10,7 @@ In this section, we will see how to print logs in an output file.
 int main() {
   nsCppLogger::DebugLogger logger("./outFolder/myReportFile.txt", 1);
 
-  logger.error(1, "Type of error", "This the message that explain the error.");
+  logger.error(1, "Type of error", "This is the message that explain the error.");
   logger.warning(1, "This is the content of the warning message.");
   logger.inform(1, "This is the content of the information message.");
 
