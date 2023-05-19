@@ -55,13 +55,12 @@ The DebugLogger class contains also method to set your own colors to use for eac
 To manage the colors **CppLogger** has an enumeration class ```LoggerColor``` in the second header file ```LoggerColor.h``` that contains all colors available for the text in the console. <br/>
 
 ```cpp
-void setErrorColors(const LoggerColor primaryColor, const LoggerColor secondaryColor);
-void setWarningColors(const LoggerColor primaryColor, const LoggerColor secondaryColor);
-void setInformationColors(const LoggerColor primaryColor, const LoggerColor secondaryColor);
+void setErrorColors(const LoggerColor color);
+void setWarningColors(const LoggerColor color);
+void setInformationColors(const LoggerColor color);
 ```
 
 Each method has the same mechanics :
-- The first parameter matches to the color used in the balise of the log type. (also used for the type error in the error logs)
-- The second parameter matches to the color used in the message of the log.
+- The *color* parameter correspond to the color that you want for the all logs of this type.
 
 So now, if you set other colors with calling this methods and your called a method to display a log, you will see the color of your log change.
