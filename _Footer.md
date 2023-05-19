@@ -1,1 +1,1 @@
-CppLogger version 1.0 - *Developped by Florian Lopitaux*
+CppLogger version 1.1 - *Developped by Florian Lopitaux*
