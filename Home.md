@@ -13,8 +13,8 @@ You can report an issue if you found a bug or you have a question/problem. <br/>
 You can also purpose a new feature idea to implement in the library.
 
 ## Version Information
-Latest Version: ```1.0``` <br/>
-Latest Release: ```15 May 2023``` <br/>
+Latest Version: ```1.1``` <br/>
+Latest Release: ```19 May 2023``` <br/>
 License: ```GNU General Public License version 3.0 (GPLv3)``` <br/>
 Contributors list:
 > - Florian Lopitaux
