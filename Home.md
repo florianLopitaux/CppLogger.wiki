@@ -18,4 +18,3 @@ Latest Release: ```19 May 2023``` <br/>
 License: ```GNU General Public License version 3.0 (GPLv3)``` <br/>
 Contributors list:
 > - Florian Lopitaux
-> -
